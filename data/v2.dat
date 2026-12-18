@@ -1,0 +1,19 @@
+SGMS	2
+COURSES	3
+C	DEMO-C	C语言程序设计
+C	DEMO-MATH	高等数学
+C	DEMO-IOT	物联网导论
+STUDENTS	12
+S	DEMO01	林一诺	2	演示一班	92	89	86
+S	DEMO02	陈子安	1	演示一班	92	86	89
+S	DEMO03	周雨晴	2	演示一班	0	75	80
+S	DEMO04	许文博	1	演示一班	-1	91	78
+S	DEMO05	梁可欣	2	演示一班	60	-2	70
+S	DEMO06	黄明轩	1	演示一班	100	96	98
+S	DEMO07	何星宇	1	演示二班	58	70	-2
+S	DEMO08	宋安然	2	演示二班	85	90	95
+S	DEMO09	谢乐遥	3	演示二班	-2	82	-1
+S	DEMO10	郑嘉树	1	演示二班	73	0	68
+S	DEMO11	吴清禾	2	演示二班	90	90	90
+S	DEMO12	苏亦辰	3	演示二班	78	67	88
+END

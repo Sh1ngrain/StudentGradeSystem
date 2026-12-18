@@ -1,0 +1,66 @@
+.compareControls{padding:18px 22px 21px;display:grid;grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr) minmax(0,.8fr);gap:14px;align-items:end}
+.compareControls>div{display:grid;gap:8px;min-width:0}
+.compareControls small{font-size:13px;color:#70809c}
+.compareControls .select select{max-width:none;min-width:0}
+.compareControls>.btn.square{width:36px;height:36px;background:#eef3ff;color:var(--blue);border-radius:10px}
+.compareControls>.btn.square:hover{background:#dce7ff}
+.compareControls>div:last-child{margin-left:8px}
+#compareSummary{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap);margin:var(--gap) 0}
+#compareSummary button{display:flex;align-items:center;gap:14px;padding:18px;justify-content:flex-start;text-align:left;font-size:13px;color:#697a95}
+#compareSummary .tile{width:40px;height:40px;border-radius:13px}
+#compareSummary strong{display:block;font-size:26px;line-height:1.1;margin-top:5px;font-weight:660}
+#compareSummary small{font-size:12px;margin-left:6px;font-weight:400;color:#66768d}
+#compareSummary button:hover{border-color:#abc4ff}
+#compareSummary .chosen{border-color:#749cff;background:linear-gradient(112deg,#f3f7ff,#fff);box-shadow:0 0 0 1px #759cff44,0 4px 11px #2e63d411}
+.diffCard h2{font-size:16px}
+.diffCard .help{border-top:1px solid var(--line);padding-top:14px}
+.diffBar{display:flex;align-items:center;gap:14px}
+.diffBar>span{height:6px;position:relative;display:block;width:clamp(80px,9vw,160px);background:#f0f3f8;border-radius:12px}
+.diffBar>span:after{content:"";height:14px;position:absolute;left:50%;top:-4px;width:1px;background:#aab9d2}
+.diffBar i{position:absolute;left:50%;height:100%;border-radius:0 6px 6px 0;background:#1cc09c}
+.diffBar.loss i{left:auto;right:50%;border-radius:6px 0 0 6px;background:#ed7975}
+.diffBar.gain b{color:#089976}
+.diffBar.loss b{color:#dc5357}
+.diffBar.even b{color:#8696ae}
+.diffCard th,.diffCard td{padding-inline:12px}
+.diffCard :is(th,td):first-child{padding-left:22px}
+.diffCard :is(th,td):last-child{padding-right:22px}
+.compareEmpty{padding:12px 18px 40px;text-align:center}
+.compareEmpty .btn{margin:auto}
+.importTop,.importModes{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.importTop{justify-content:space-between;margin-bottom:14px;color:#6f7f97;font-size:13px}
+.dropfile{display:flex;align-items:center;justify-content:center;flex-direction:column;position:relative;padding:20px;gap:8px;border-radius:12px;color:var(--blue);background:#f5f8ff;border:1.5px dashed #a6bff8;cursor:pointer}
+.dropfile strong{color:var(--blue);max-width:100%;overflow-wrap:anywhere;text-align:center}
+.dropfile span{color:#798aa7;font-size:12px}
+.dropfile:hover,.dropfile:focus-within,.dropfile.over{background:#eff4ff;border-color:#6e9cff}
+.dropfile input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.importModes{padding:16px 0;font-size:13px}
+.importModes label{display:flex;align-items:center;gap:5px;cursor:pointer}
+.importStats{padding:11px 14px;line-height:1.65;background:#f2f6ff;border-radius:8px;margin:0 0 10px;font-size:13px}
+#preview .help{padding:0}
+#preview .scroll{max-height:30vh;margin-top:10px}
+#preview th{position:sticky;top:0}
+#preview td,#preview th{padding:8px 12px;font-size:13px;height:36px}
+#preview .bad{font-size:13px}
+.gradeImport .body{padding-block:15px}
+.gradeImport footer{padding-block:12px}
+@media(max-width:1120px){
+ #compareSummary{gap:11px}#compareSummary button{padding:13px 10px;gap:9px}#compareSummary .tile{width:34px;height:34px}
+ .diffCard td,.diffCard th{padding:9px}
+ .diffBar>span{width:72px}
+}
+@media(max-width:750px){
+ .compareControls{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);padding:14px;gap:9px}
+ .compareControls>div:last-child{grid-column:1/-1;margin:0}
+ .compareControls .select>svg:first-child{display:none}
+ .compareControls .select select{padding-left:11px}
+ .compareControls>.btn.square{width:30px}
+ #compareSummary{grid-template-columns:repeat(5,1fr);gap:5px}
+ #compareSummary button{justify-content:center;text-align:center;font-size:12px;padding:12px 4px;border-radius:10px}
+ #compareSummary small,#compareSummary .tile{display:none}
+ #compareSummary strong{font-size:21px}
+ .diffCard .actions{margin:0;width:100%;justify-content:space-between}
+ .importModes{gap:7px}
+}
+@media(max-height:770px){.dropfile{padding:12px}.gradeImport .cardhead{padding-block:10px}.gradeImport .body{padding-block:12px}.gradeImport .importModes{padding-block:10px}.gradeImport .importTop{margin-bottom:10px}.gradeImport .help{font-size:12px}}
+

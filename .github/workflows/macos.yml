@@ -1,0 +1,22 @@
+name: macOS checks
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify bundled service
+        run: |
+          sh -n Start-Mac.command
+          node tests/check.mjs
+          node tests/workflows.cjs
+      - name: Rebuild from C and test
+        run: |
+          sh build-mac.sh
+          GRADE_TEST_BINARY=build/GradeSystem-local node tests/check.mjs

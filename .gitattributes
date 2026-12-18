@@ -1,0 +1,8 @@
+* text=auto
+*.dat text eol=lf
+*.cmd text eol=crlf
+web/exceljs.min.js -text linguist-vendored
+*.sh text eol=lf
+*.command text eol=lf
+GradeSystem-* binary
+GradeSystem.exe binary
